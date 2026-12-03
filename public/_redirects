@@ -1,0 +1,12 @@
+# Artículos viejos en inglés → sus versiones actuales en castellano.
+# Google todavía los tiene registrados y hoy dan 404.
+/articles                                    /articulos                              301
+/articles/                                   /articulos                              301
+/articles/divorce-in-argentina               /articulos/divorcio-en-jujuy            301
+/articles/divorce-in-argentina/              /articulos/divorcio-en-jujuy            301
+/articles/succession-inheritance-argentina   /articulos/sucesion-herencia-jujuy      301
+/articles/succession-inheritance-argentina/  /articulos/sucesion-herencia-jujuy      301
+/articles/unfair-dismissal-argentina         /articulos/despido-injustificado-jujuy  301
+/articles/unfair-dismissal-argentina/        /articulos/despido-injustificado-jujuy  301
+/articles/labor-reform-argentina-2026        /articulos/reforma-laboral-argentina    301
+/articles/labor-reform-argentina-2026/       /articulos/reforma-laboral-argentina    301
