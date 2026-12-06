@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "online lawyer Argentina",
   ],
   alternates: {
-    canonical: "https://www.estudiolcb.com.ar/",
+    canonical: "https://www.miguelalabi.com/",
   },
 };
 

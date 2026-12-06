@@ -10,7 +10,7 @@ import "./globals.css";
 
 const montserrat = Montserrat({ subsets: ["latin"], display: "swap" });
 
-const siteUrl = "https://www.estudiolcb.com.ar";
+const siteUrl = "https://www.miguelalabi.com";
 const officeName = "Dr. Miguel Alabi - Lawyer in Tucuman";
 const officeDescription =
   "Law firm in Tucuman focused on civil, labor, family and criminal law. Member of the European Association of Lawyers (AEA). In-person and remote consultations for clients in Argentina and abroad.";

@@ -15,14 +15,15 @@ export const metadata: Metadata = {
     "Tucuman lawyer articles",
   ],
   alternates: {
-    canonical: "https://www.estudiolcb.com.ar/articles",
+    canonical: "https://www.miguelalabi.com/articles/",
   },
   openGraph: {
     title: "Legal articles and practical guides in Argentina",
     description:
       "Practical legal content about family, succession and labor matters in Argentina.",
     type: "website",
-    url: "https://www.estudiolcb.com.ar/articles",
+    url: "https://www.miguelalabi.com/articles/",
+    images: ["/logo.png"],
   },
 };
 

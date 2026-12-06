@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useLanguage } from "@/providers/LanguageProvider";
 
 const pageUrl =
-  "https://www.estudiolcb.com.ar/articles/labor-reform-argentina-2026";
+  "https://www.miguelalabi.com/articles/labor-reform-argentina-2026/";
 const softCard =
   "rounded-[2rem] border border-zinc-800 bg-zinc-950/75 p-7 backdrop-blur-2xl shadow-[16px_16px_36px_rgba(0,0,0,0.78),-10px_-10px_24px_rgba(63,63,70,0.22),inset_1px_1px_0_rgba(113,113,122,0.25)]";
 
@@ -154,7 +154,7 @@ export default function LaborReformArgentinaContent() {
         name: "Dr. Miguel Alabi - Lawyer in Tucuman",
         logo: {
           "@type": "ImageObject",
-          url: "https://www.estudiolcb.com.ar/logo.webp",
+          url: "https://www.miguelalabi.com/logo.webp",
         },
       },
     },
