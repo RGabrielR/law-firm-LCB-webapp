@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.estudiolcb.com.ar/sitemap.xml
+Sitemap: https://www.miguelalabi.com/sitemap.xml
 
 # Google bots
 User-agent: Googlebot

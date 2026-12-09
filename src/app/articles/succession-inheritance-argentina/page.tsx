@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import SuccessionInheritanceContent from "@/app/articles/succession-inheritance-argentina/SuccessionInheritanceContent";
 
 const pageUrl =
-  "https://www.estudiolcb.com.ar/articles/succession-inheritance-argentina";
+  "https://www.miguelalabi.com/articles/succession-inheritance-argentina/";
 
 export const metadata: Metadata = {
   title: "Succession and inheritance in Argentina: how to start the process",
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
       "Practical guide to documentation, stages and critical points in succession proceedings in Argentina.",
     type: "article",
     url: pageUrl,
+    images: ["/logo.png"],
   },
 };
 

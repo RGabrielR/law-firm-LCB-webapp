@@ -21,7 +21,7 @@ export default function ArticlesIndex() {
       "@type": "ListItem",
       position: index + 1,
       name: article.title,
-      url: `https://www.estudiolcb.com.ar/articles/${article.slug}`,
+      url: `https://www.miguelalabi.com/articles/${article.slug}/`,
     })),
   };
 

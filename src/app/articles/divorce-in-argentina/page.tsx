@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 import DivorceInArgentinaContent from "@/app/articles/divorce-in-argentina/DivorceInArgentinaContent";
 
-const pageUrl = "https://www.estudiolcb.com.ar/articles/divorce-in-argentina";
+const pageUrl = "https://www.miguelalabi.com/articles/divorce-in-argentina/";
 
 export const metadata: Metadata = {
   title: "Divorce in Argentina: process, requirements and key agreements",
@@ -24,6 +24,7 @@ export const metadata: Metadata = {
       "Practical guide to documentation, filing stages and major agreements in a divorce case in Argentina.",
     type: "article",
     url: pageUrl,
+    images: ["/logo.png"],
   },
 };
 

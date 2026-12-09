@@ -4,7 +4,7 @@ import Link from "next/link";
 
 import { useLanguage } from "@/providers/LanguageProvider";
 
-const pageUrl = "https://www.estudiolcb.com.ar/articles/divorce-in-argentina";
+const pageUrl = "https://www.miguelalabi.com/articles/divorce-in-argentina/";
 const card =
   "rounded-3xl border border-zinc-800 bg-zinc-950/75 p-7 backdrop-blur-xl shadow-[14px_14px_30px_rgba(0,0,0,0.7),-8px_-8px_22px_rgba(63,63,70,0.18),inset_1px_1px_0_rgba(113,113,122,0.2)]";
 
@@ -138,7 +138,7 @@ export default function DivorceInArgentinaContent() {
         name: "Dr. Miguel Alabi - Lawyer in Tucuman",
         logo: {
           "@type": "ImageObject",
-          url: "https://www.estudiolcb.com.ar/logo.webp",
+          url: "https://www.miguelalabi.com/logo.webp",
         },
       },
     },

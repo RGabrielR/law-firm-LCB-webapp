@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import LaborReformArgentinaContent from "@/app/articles/labor-reform-argentina-2026/LaborReformArgentinaContent";
 
 const pageUrl =
-  "https://www.estudiolcb.com.ar/articles/labor-reform-argentina-2026";
+  "https://www.miguelalabi.com/articles/labor-reform-argentina-2026/";
 
 export const metadata: Metadata = {
   title: "Law 27.802: key points of labor reform in Argentina",
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
       "Overview of several changes attributed to Law 27.802 and their possible impact on workers and employers.",
     type: "article",
     url: pageUrl,
+    images: ["/logo.png"],
   },
 };
 

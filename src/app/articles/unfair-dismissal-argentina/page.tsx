@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import UnfairDismissalContent from "@/app/articles/unfair-dismissal-argentina/UnfairDismissalContent";
 
 const pageUrl =
-  "https://www.estudiolcb.com.ar/articles/unfair-dismissal-argentina";
+  "https://www.miguelalabi.com/articles/unfair-dismissal-argentina/";
 
 export const metadata: Metadata = {
   title: "Dismissal without cause in Argentina: compensation and first steps",
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
       "Practical guide to compensation items, deadlines and first actions after dismissal without cause in Argentina.",
     type: "article",
     url: pageUrl,
+    images: ["/logo.png"],
   },
 };
 
