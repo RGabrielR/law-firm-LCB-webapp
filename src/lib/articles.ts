@@ -149,6 +149,28 @@ export const articles: ArticleMeta[] = [
     ],
   },
   {
+    slug: "recuperar-mercaderia-secuestrada-aduana",
+    title:
+      "Me secuestraron mercadería en la frontera o en la ruta: ¿se puede recuperar?",
+    seoTitle: "Cómo recuperar mercadería secuestrada",
+    description:
+      "¿Aduana o Gendarmería te sacó mercadería traída de Bolivia o sin factura? Cuándo se puede recuperar, cuándo no, qué multa corresponde y cuándo llamar a un abogado.",
+    category: "Comercio Exterior y Aduana",
+    publishedAt: "2026-12-29",
+    modifiedAt: "2026-12-29",
+    keywords: [
+      "recuperar mercaderia secuestrada",
+      "gendarmeria me saco la mercaderia",
+      "aduana me retuvo la mercaderia",
+      "mercaderia sin factura secuestrada",
+      "traer mercaderia de bolivia a argentina",
+      "contrabando menor multa",
+      "articulo 987 codigo aduanero",
+      "articulo 947 codigo aduanero",
+      "abogado aduana la quiaca",
+    ],
+  },
+  {
     slug: "abogados-mineria-litio-jujuy",
     title:
       "Guía legal de la minería jujeña: litio en la Puna, concesiones, superficiarios y comunidades",

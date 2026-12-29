@@ -212,7 +212,14 @@ export default function ComercioExteriorAduanaJujuyPage() {
             Es habitual en los controles sobre las rutas nacionales 9 y 34 y en
             los pasos fronterizos. La mercadería queda retenida hasta que se
             acredita su origen legal. Lo que se declare y firme en el acta
-            inicial condiciona toda la defensa posterior.
+            inicial condiciona toda la defensa posterior. Mirá en qué casos{" "}
+            <Link
+              href="/articulos/recuperar-mercaderia-secuestrada-aduana"
+              className="font-semibold text-amber-700 underline underline-offset-4 hover:text-amber-800"
+            >
+              se puede recuperar la mercadería secuestrada
+            </Link>{" "}
+            y en cuáles no.
           </p>
           <h3>Declaración inexacta</h3>
           <p>
@@ -289,8 +296,8 @@ export default function ComercioExteriorAduanaJujuyPage() {
 
         <RelatedArticles
           slugs={[
+            "recuperar-mercaderia-secuestrada-aduana",
             "abogados-mineria-litio-jujuy",
-            "abogados-productores-tabacaleros-jujuy",
             "migracion-extranjeros-jujuy",
           ]}
         />
